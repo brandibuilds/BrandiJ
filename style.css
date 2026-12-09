@@ -204,6 +204,10 @@ label {
     text-align: center; 
     padding: 12px;
   }
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
 }
 
 /* Scrolling for table on Key Concepts Page */
