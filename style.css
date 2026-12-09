@@ -173,7 +173,22 @@
     font-size: 20px;
   }
 }
-  
+
+/* Scrolling for table on Key Concepts Page */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse; 
+}
+th, td {
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+
+
 
   
   
