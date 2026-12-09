@@ -172,6 +172,15 @@
   h2 {
     font-size: 20px;
   }
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  nav a {
+    display: block;
+    text-align: center; 
+    padding: 12px;
+  }
 }
 
 /* Scrolling for table on Key Concepts Page */
