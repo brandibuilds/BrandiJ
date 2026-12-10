@@ -181,7 +181,7 @@ img {
 }
 /* Images Adjustment */
 
-img {
+.all-img {
   max-width: 100%;
   height: auto;
 }
