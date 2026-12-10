@@ -211,7 +211,7 @@ label {
 }
 
 /* Scrolling for table on Key Concepts Page */
-.table-container {
+#table-container {
   width: 100%;
   overflow-x: auto;
 }
