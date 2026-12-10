@@ -41,7 +41,7 @@ quizForm.addEventListener("submit", function(event) {
     }
   }
   updateTimer();
-  const countdown = setInterval(updateTimer, 1000);
+  countdown = setInterval(updateTimer, 1000);
 //stop timer - show user time//
   quizForm.addEventListener("submit", function(event) {
     event.preventDefault();
