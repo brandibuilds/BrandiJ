@@ -171,6 +171,12 @@ label {
   cursor: pointer;
 }
 
+/* Images Adjustment */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
 /* Tablet View */
 @media screen and (max-width: 1024px) {
   body {
