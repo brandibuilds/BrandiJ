@@ -171,6 +171,14 @@ label {
   cursor: pointer;
 }
 
+/* Images Styling */
+img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  display: block; 
+  margin: 20px auto;
+}
 /* Images Adjustment */
 
 img {
